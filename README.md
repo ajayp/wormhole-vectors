@@ -2,7 +2,7 @@
 
 **Search "java" and get programming results when that's what you mean, or coffee results when it's not — automatically, without synonym lists.**
 
-This project is a PoC implementing **Wormhole Vectors** — a search retrieval technique proposed by Trey Grainger. 
+This project is a PoC implementing **Wormhole Vectors** — a search retrieval technique by Trey Grainger. 
 
 The idea: use a vector search to find the right neighborhood of documents, then let those documents tell you which keywords to search with — so the second search is guided by the first, not running blind on the raw query. Built on Apache Solr.
 
